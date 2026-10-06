@@ -1063,6 +1063,38 @@
       "status": "OK",
       "expires": null,
       "addedAt": "2026-09-27T00:39:51.654Z"
+    },
+    "OPERACOLLAB": {
+      "rewards": [
+        "Primogem*30;Mora*20000;Hero's Wit*2"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-09-29T06:18:05.908Z"
+    },
+    "NEEI8A8341OW": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-09-30T14:27:49.612Z"
+    },
+    "NEEIJB764CA3": {
+      "rewards": [
+        "Primogem*60"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-10-06T20:49:50.678Z"
+    },
+    "6LS3F3LS5K87": {
+      "rewards": [
+        "Primogem*20;Geode of Replication*160"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-10-06T20:49:50.679Z"
     }
   },
   "hkrpg": {
@@ -1617,6 +1649,22 @@
       "status": "OK",
       "expires": null,
       "addedAt": "2026-09-20T12:33:12.120Z"
+    },
+    "PEARLAPPRAISE": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-09-28T04:59:31.970Z"
+    },
+    "RT4BPNA8FBS3": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-09-30T09:49:21.988Z"
     }
   },
   "nap": {
