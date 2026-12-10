@@ -1111,6 +1111,54 @@
       "status": "OK",
       "expires": null,
       "addedAt": "2026-11-02T02:39:38.472Z"
+    },
+    "BDDXLL2RKD9S": {
+      "rewards": [
+        "Primogem*60;Adventurer's Experience*5"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.016Z"
+    },
+    "AZHGG7H2ZQZS": {
+      "rewards": [
+        "Mora*10000;Adventurer's Experience*10;Fine Enhancement Ore*5;Stir-Fried Fish Noodles*5;Jueyun Chili Chicken*5"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.018Z"
+    },
+    "ANASTASYA": {
+      "rewards": [
+        "Mora*20000;Hero's Wit*2;Mystic Enhancement Ore*2"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.018Z"
+    },
+    "CDOF4X83H7X2": {
+      "rewards": [
+        "Mora*10000;Adventurer's Experience*10;Fine Enhancement Ore*5;Stir-Fried Fish Noodles*5;Jueyun Chili Chicken*5"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.018Z"
+    },
+    "QYJWFB784MFL": {
+      "rewards": [
+        "Primogem*60;Adventurer's Experience*5"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.018Z"
+    },
+    "POYMANSXF877": {
+      "rewards": [
+        "Primogem*20;Geode of Replication*160"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.018Z"
     }
   },
   "hkrpg": {
@@ -1689,6 +1737,22 @@
       "status": "OK",
       "expires": null,
       "addedAt": "2026-11-02T02:39:39.205Z"
+    },
+    "AEONAHA": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.548Z"
+    },
+    "7B4VU9SSYEVT": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.548Z"
     }
   },
   "nap": {
@@ -2251,6 +2315,54 @@
       "status": "OK",
       "expires": null,
       "addedAt": "2026-11-02T02:39:39.557Z"
+    },
+    "RETURN2ZZZ": {
+      "rewards": [
+        "Polychrome*60;Denny*6,666"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.937Z"
+    },
+    "ZZZ34SUNBRINGER": {
+      "rewards": [
+        "Polychrome*60;Denny*6,666"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.937Z"
+    },
+    "INKSHIFT34": {
+      "rewards": [
+        "Polychrome*20;Denny*2,222"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.937Z"
+    },
+    "HOLLOWRUN34": {
+      "rewards": [
+        "Polychrome*20;Denny*2,222"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.937Z"
+    },
+    "LEVELUP34": {
+      "rewards": [
+        "Polychrome*20;Denny*2,222"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.937Z"
+    },
+    "ZZZHSRCOLLAB": {
+      "rewards": [
+        "Polychrome*50"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T03:43:52.937Z"
     }
   }
 }
