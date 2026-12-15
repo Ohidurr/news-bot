@@ -1159,6 +1159,14 @@
       "status": "OK",
       "expires": null,
       "addedAt": "2026-12-10T03:43:52.018Z"
+    },
+    "GS73XIABBB": {
+      "rewards": [
+        "Mora*30000;Hero's Wit*3;Mystic Enhancement Ore*5"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-10T20:21:32.510Z"
     }
   },
   "hkrpg": {
@@ -1753,6 +1761,46 @@
       "status": "OK",
       "expires": null,
       "addedAt": "2026-12-10T03:43:52.548Z"
+    },
+    "HT4DV8SBYFTB": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-11T12:01:39.110Z"
+    },
+    "7SLDDQTSZESF": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-11T12:01:39.110Z"
+    },
+    "4A5DU8BBHXT3": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-11T12:01:39.110Z"
+    },
+    "REDVELVETFR1": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-11T13:42:18.072Z"
+    },
+    "2026HYFXOXO": {
+      "rewards": [
+        "N/A"
+      ],
+      "status": "OK",
+      "expires": null,
+      "addedAt": "2026-12-11T13:42:18.072Z"
     }
   },
   "nap": {
